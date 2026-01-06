@@ -1,0 +1,16 @@
+# Pacifica Market Maker Bot v3 - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Async HTTP client with connection pooling
+aiohttp>=3.9.0
+
+# Cryptographic signing
+pynacl>=1.5.0
+
+# Base58 encoding for keys
+base58>=2.1.1
+
+# Standard library modules used (no install needed):
+# - asyncio, json, time, uuid, logging, signal, sys
+# - dataclasses, typing, decimal, collections, contextlib
+# - argparse, os, enum
